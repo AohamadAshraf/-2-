@@ -1,0 +1,208 @@
+/* ===========================
+   منصة الطب وعلوم الحياة
+   تصميم احترافي
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family: "Cairo", sans-serif;
+
+    background:linear-gradient(135deg,#0f4c81,#14b8c4);
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+/*========================*/
+
+.container{
+
+    width:100%;
+
+    max-width:900px;
+
+    background:#ffffff;
+
+    padding:50px;
+
+    border-radius:25px;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.18);
+
+    text-align:center;
+
+}
+
+/*========================*/
+
+h1{
+
+    color:#0f4c81;
+
+    font-size:38px;
+
+    margin-bottom:30px;
+
+}
+
+/*========================*/
+
+p{
+
+    color:#555;
+
+    font-size:22px;
+
+    line-height:2;
+
+    margin-bottom:40px;
+
+}
+
+/*==========================
+زر الترحيب
+==========================*/
+
+.main-btn{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    background:#14b8c4;
+
+    color:white;
+
+    padding:18px 55px;
+
+    border-radius:15px;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    transition:.35s;
+
+}
+
+.main-btn:hover{
+
+    background:#0f4c81;
+
+    transform:translateY(-5px);
+
+    box-shadow:0 15px 25px rgba(0,0,0,.25);
+
+}
+
+/*==========================
+الكروت
+==========================*/
+
+.card{
+
+    display:block;
+
+    text-decoration:none;
+
+    background:white;
+
+    color:#0f4c81;
+
+    border:3px solid #14b8c4;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    margin:20px auto;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    transition:.35s;
+
+    max-width:600px;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+
+}
+
+.card:hover{
+
+    background:#14b8c4;
+
+    color:white;
+
+    transform:translateY(-7px);
+
+    box-shadow:0 18px 35px rgba(0,0,0,.22);
+
+}
+
+/*==========================
+عناوين الأقسام
+==========================*/
+
+h1:not(:first-child){
+
+    margin-top:50px;
+
+}
+
+/*==========================
+Responsive
+==========================*/
+
+@media(max-width:768px){
+
+.container{
+
+padding:30px;
+
+}
+
+h1{
+
+font-size:28px;
+
+}
+
+p{
+
+font-size:18px;
+
+}
+
+.main-btn{
+
+font-size:18px;
+
+padding:15px 35px;
+
+}
+
+.card{
+
+font-size:20px;
+
+padding:20px;
+
+}
+
+}
